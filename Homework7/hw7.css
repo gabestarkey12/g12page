@@ -1,0 +1,94 @@
+/* General page formatting */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header formatting */
+header {
+    background-color: #34495e;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Main content */
+main {
+    display: flex;
+    justify-content: center;
+    padding: 30px 15px;
+}
+
+/* To-do list box */
+.todo-box {
+    background-color: white;
+    width: 80%;
+    max-width: 600px;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+/* Input and button formatting */
+.input-area {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 15px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #217dbb;
+}
+
+/* Task formatting */
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Completed tasks */
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Task buttons */
+li button {
+    margin-left: 5px;
+}
+
+/* Mobile formatting */
+@media (max-width: 600px) {
+
+    .todo-box {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .input-area {
+        flex-direction: column;
+    }
+
+    li {
+        flex-wrap: wrap;
+    }
+}
