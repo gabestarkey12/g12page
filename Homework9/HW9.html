@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Favorite Fall Treats</title>
+    <link rel="stylesheet" href="hw9style.css">
+</head>
+
+<body>
+    <div id="background_image">
+        <div id="main_box">
+
+            <header>
+                <h1>Fall Vibes Are in The Air</h1>
+                <p>Find a new favorite fall treat or see one you already love!</p>
+            </header>
+
+            <main>
+                <h2 id="favfoods">My Favorite Fall Treats</h2>
+
+                <div id="searchArea">
+                    <input type="text" id="searchInput" placeholder="Search for a treat...">
+                    <button id="searchButton">Search</button>
+                </div>
+
+                <ul id="treatList"></ul>
+
+                <section id="contactSection">
+                    <h2>Contact Us</h2>
+                    <p>Have a question or suggestion? Send us a message!</p>
+
+                    <form id="contactForm" novalidate>
+
+                        <div class="form-group">
+                            <label for="name">Name:</label>
+                            <input type="text" id="name" placeholder="First and last name">
+                            <p class="error-message" id="nameError"></p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" placeholder="example@email.com">
+                            <p class="error-message" id="emailError"></p>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message:</label>
+                            <textarea id="message" rows="5" placeholder="Write your message here..."></textarea>
+                            <p class="error-message" id="messageError"></p>
+                            <p id="characterCount">0 / 300 characters</p>
+                        </div>
+
+                        <button type="submit" id="submitButton">Submit</button>
+
+                        <p id="successMessage"></p>
+                    </form>
+                </section>
+            </main>
+
+        </div>
+    </div>
+
+    <script src="hw9script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>
