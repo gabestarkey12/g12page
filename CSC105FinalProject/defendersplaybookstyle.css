@@ -1,0 +1,622 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f0e8;
+    color: #182824;
+}
+
+header {
+    background-color: #101d1b;
+    padding: 15px 5%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: #a5c9a5;
+    font-size: 22px;
+}
+
+.navigation {
+    list-style-type: none;
+    display: flex;
+    gap: 25px;
+    padding: 0;
+}
+
+.navigation a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navigation a:hover,
+.navigation a.active {
+    color: #a5c9a5;
+}
+
+footer {
+    background-color: #101d1b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* Home page */
+
+.hero {
+    min-height: 500px;
+    background-image: linear-gradient(
+        rgba(16, 29, 27, 0.75),
+        rgba(16, 29, 27, 0.75)
+    ), url("images/stadium.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #a5c9a5;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    line-height: 1.15;
+}
+
+.hero-description {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.main-button {
+    display: inline-block;
+    background-color: #a5c9a5;
+    color: #101d1b;
+    padding: 14px 22px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.main-button:hover {
+    background-color: white;
+}
+
+.introduction {
+    text-align: center;
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 0 25px;
+}
+
+.introduction h2,
+.categories h2 {
+    letter-spacing: 2px;
+}
+
+.introduction p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.categories {
+    padding: 40px 8%;
+    text-align: center;
+    background-color: #e5e9df;
+}
+
+.category-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.category-card {
+    background-color: white;
+    max-width: 420px;
+    flex: 1;
+    padding-bottom: 25px;
+}
+
+.category-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.category-card h3 {
+    letter-spacing: 2px;
+}
+
+.category-card p {
+    padding: 0 20px;
+    line-height: 1.6;
+}
+
+.category-card a {
+    color: #285c3c;
+    font-weight: bold;
+}
+
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    .navigation {
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: 400px;
+        padding: 40px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .category-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .category-card {
+        width: 100%;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .logo {
+        font-size: 18px;
+        text-align: center;
+    }
+
+    .navigation {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .subtitle {
+        font-size: 12px;
+    }
+}
+
+
+/* Training page */
+
+.training-hero {
+    min-height: 350px;
+    background-image: linear-gradient(
+        rgba(16, 29, 27, 0.75),
+        rgba(16, 29, 27, 0.75)
+    ), url("images/training.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+    color: white;
+}
+
+.training-hero div {
+    max-width: 650px;
+}
+
+.training-hero h1 {
+    font-size: 45px;
+}
+
+.training-hero p {
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+.training-intro {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.training-intro p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.drill-section {
+    background-color: #e5e9df;
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.drill-section > p {
+    line-height: 1.6;
+}
+
+.filter-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 25px 0 35px;
+}
+
+.filter-button {
+    background-color: #101d1b;
+    color: white;
+    border: 2px solid #101d1b;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+.filter-button:hover,
+.filter-button.active-filter {
+    background-color: #a5c9a5;
+    color: #101d1b;
+}
+
+#drillContainer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.drill-card {
+    background-color: white;
+    width: 280px;
+    text-align: left;
+    border: 2px solid #182824;
+    padding-bottom: 20px;
+}
+
+.drill-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.drill-card h3 {
+    padding: 0 15px;
+    color: #285c3c;
+}
+
+.drill-card p {
+    padding: 0 15px;
+    line-height: 1.6;
+}
+
+.drill-card .drill-category {
+    color: #285c3c;
+    font-weight: bold;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+#noResults {
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+.training-tip {
+    background-color: #182824;
+    color: white;
+    text-align: center;
+    padding: 45px 10%;
+}
+
+.training-tip h2 {
+    color: #a5c9a5;
+    letter-spacing: 2px;
+}
+
+.training-tip p {
+    line-height: 1.8;
+    max-width: 750px;
+    margin: auto;
+}
+
+@media screen and (max-width: 768px) {
+    .training-hero {
+        min-height: 300px;
+        padding: 40px 7%;
+    }
+
+    .training-hero h1 {
+        font-size: 35px;
+    }
+
+    .drill-card {
+        width: 100%;
+        max-width: 420px;
+    }
+
+    .filter-buttons {
+        gap: 8px;
+    }
+
+    .filter-button {
+        padding: 10px 13px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .training-hero h1 {
+        font-size: 29px;
+    }
+
+    .training-intro h2,
+    .drill-section h2,
+    .training-tip h2 {
+        font-size: 21px;
+    }
+}
+
+
+/* Recovery page */
+
+.recovery-hero {
+    min-height: 350px;
+    background-image: linear-gradient(
+        rgba(16, 29, 27, 0.75),
+        rgba(16, 29, 27, 0.75)
+    ), url("images/recovery.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding: 50px 10%;
+    color: white;
+}
+
+.recovery-hero div {
+    max-width: 650px;
+}
+
+.recovery-hero h1 {
+    font-size: 45px;
+}
+
+.recovery-hero p {
+    font-size: 17px;
+    line-height: 1.7;
+}
+
+.recovery-intro {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 0 25px;
+    text-align: center;
+}
+
+.recovery-intro p {
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.recovery-topics {
+    background-color: #e5e9df;
+    padding: 45px 8%;
+    text-align: center;
+}
+
+.recovery-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.recovery-card {
+    background-color: white;
+    width: 45%;
+    max-width: 400px;
+    text-align: left;
+    padding-bottom: 20px;
+    border: 2px solid #182824;
+}
+
+.recovery-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.recovery-card h3 {
+    color: #285c3c;
+    padding: 0 18px;
+    letter-spacing: 1px;
+}
+
+.recovery-card p {
+    padding: 0 18px;
+    line-height: 1.7;
+}
+
+.recovery-checklist {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.recovery-checklist > p {
+    line-height: 1.6;
+}
+
+.checklist-box {
+    background-color: white;
+    max-width: 600px;
+    margin: 30px auto 0;
+    padding: 25px;
+    border: 2px solid #182824;
+    text-align: left;
+}
+
+.checklist-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 5px;
+    border-bottom: 1px solid #d5ddd3;
+}
+
+.checklist-item input {
+    width: 20px;
+    height: 20px;
+    accent-color: #285c3c;
+    cursor: pointer;
+}
+
+.checklist-item label {
+    cursor: pointer;
+    line-height: 1.5;
+}
+
+.progress-area {
+    margin-top: 25px;
+    text-align: center;
+}
+
+#progressText {
+    font-weight: bold;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 18px;
+    background-color: #dce3da;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#progressFill {
+    width: 0%;
+    height: 100%;
+    background-color: #285c3c;
+    transition: width 0.3s;
+}
+
+#resetButton {
+    display: block;
+    margin: 25px auto 0;
+    background-color: #101d1b;
+    color: white;
+    padding: 12px 22px;
+    border: none;
+    cursor: pointer;
+}
+
+#resetButton:hover {
+    background-color: #285c3c;
+}
+
+.recovery-tip {
+    background-color: #182824;
+    color: white;
+    text-align: center;
+    padding: 45px 10%;
+}
+
+.recovery-tip h2 {
+    color: #a5c9a5;
+    letter-spacing: 2px;
+}
+
+.recovery-tip p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+@media screen and (max-width: 768px) {
+    .recovery-hero {
+        min-height: 300px;
+        padding: 40px 7%;
+    }
+
+    .recovery-hero h1 {
+        font-size: 35px;
+    }
+
+    .recovery-card {
+        width: 100%;
+        max-width: 450px;
+    }
+
+    .checklist-box {
+        padding: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .recovery-hero h1 {
+        font-size: 29px;
+    }
+
+    .recovery-intro h2,
+    .recovery-topics h2,
+    .recovery-checklist h2,
+    .recovery-tip h2 {
+        font-size: 21px;
+    }
+}
+
+
+
+a:focus,
+button:focus,
+input:focus {
+    outline: 3px solid #285c3c;
+    outline-offset: 4px;
+}
+
+a {
+    text-underline-offset: 3px;
+}
+
+button {
+    min-height: 44px;
+}
+
+p {
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        scroll-behavior: auto;
+        transition: none !important;
+    }
+}

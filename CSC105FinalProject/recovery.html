@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recovery | The Defender's Playbook</title>
+    <link rel="stylesheet" href="defendersplaybookstyle.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2 class="logo">THE DEFENDER'S PLAYBOOK</h2>
+
+            <ul class="navigation">
+                <li><a href="homepage.html">Home</a></li>
+                <li><a href="training.html">Training</a></li>
+                <li><a href="recovery.html" class="active">Recovery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="recovery-hero">
+            <div>
+                <p class="subtitle">RECOVER WITH PURPOSE</p>
+
+                <h1>REST. RESET. REPEAT.</h1>
+
+                <p>
+                    Your progress doesn't stop when training ends.
+                    Recovery is an important part of becoming a
+                    stronger, healthier, and more complete player.
+                </p>
+            </div>
+        </section>
+
+        <section class="recovery-intro">
+
+            <h2>THE OTHER SIDE OF PERFORMANCE</h2>
+
+            <p>
+                Training challenges your body, but recovery helps
+                you adapt to that challenge. Getting enough sleep,
+                eating balanced meals, staying hydrated, and
+                maintaining mobility can help support your
+                performance on the field.
+            </p>
+
+        </section>
+
+        <section class="recovery-topics">
+
+            <h2>FOUR PILLARS OF RECOVERY</h2>
+
+            <div class="recovery-container">
+
+                <div class="recovery-card">
+                    <img src="images/mobility.jpg" alt="Soccer player stretching on a field">
+
+                    <h3>MOBILITY</h3>
+
+                    <p>
+                        Maintain flexibility and movement quality
+                        through regular mobility work and
+                        appropriate stretching.
+                    </p>
+                </div>
+
+                <div class="recovery-card">
+                    <img src="images/nutrition.jpg" alt="Balanced meal with protein, vegetables, and carbohydrates">
+
+                    <h3>NUTRITION</h3>
+
+                    <p>
+                        Eat balanced meals with carbohydrates,
+                        protein, healthy fats, and a variety of
+                        fruits and vegetables.
+                    </p>
+                </div>
+
+                <div class="recovery-card">
+                    <img src="images/sleep.jpg" alt="Comfortable bedroom prepared for a good night's sleep">
+
+                    <h3>SLEEP</h3>
+
+                    <p>
+                        Give your body time to rest and recover.
+                        Consistent, quality sleep supports physical
+                        and mental performance.
+                    </p>
+                </div>
+
+                <div class="recovery-card">
+                    <img src="images/injury.jpg" alt="Athlete performing a controlled warm-up exercise">
+
+                    <h3>INJURY PREVENTION</h3>
+
+                    <p>
+                        Warm up properly, increase training loads
+                        gradually, and pay attention to signs of
+                        excessive fatigue.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="recovery-checklist">
+
+            <h2>YOUR DAILY RECOVERY CHECKLIST</h2>
+
+            <p>
+                Check off each habit as you complete it.
+                Keep track of your daily recovery routine.
+            </p>
+
+            <div class="checklist-box">
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="water">
+                    <label for="water">Stay hydrated throughout the day</label>
+                </div>
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="nutrition">
+                    <label for="nutrition">Eat balanced meals</label>
+                </div>
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="mobility">
+                    <label for="mobility">Complete mobility or stretching work</label>
+                </div>
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="rest">
+                    <label for="rest">Allow time for rest and recovery</label>
+                </div>
+
+                <div class="checklist-item">
+                    <input type="checkbox" id="sleep">
+                    <label for="sleep">Get enough sleep</label>
+                </div>
+
+                <div class="progress-area">
+
+                    <p id="progressText" aria-live="polite">
+                        0 of 5 habits completed
+                    </p>
+
+                    <div class="progress-bar">
+                        <div id="progressFill"></div>
+                    </div>
+
+                </div>
+
+                <button id="resetButton" type="button">
+                    Reset Checklist
+                </button>
+
+            </div>
+
+        </section>
+
+        <section class="recovery-tip">
+
+            <h2>CONSISTENCY IS KEY</h2>
+
+            <p>
+                Recovery isn't something you should only think
+                about when you're exhausted. Make it part of your
+                routine, just like training. Listen to your body
+                and remember that rest is part of improvement.
+            </p>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 The Defender's Playbook | Train with purpose.</p>
+    </footer>
+
+    <script src="recovery.js"></script>
+
+</body>
+</html>
